@@ -1,0 +1,11 @@
+{
+  "name": "smollm2-360m-q4km",
+  "type": "gguf",
+  "artifact": "bundles/smollm2-360m-instruct-q4_k_m.gguf",
+  "disk_mb": 258,
+  "min_free_ram_mb": 1400,
+  "max_vram_mb": 400,
+  "recommended_gpu_layers": 0,
+  "ctx_size": 512,
+  "n_predict": 96
+}
