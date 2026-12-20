@@ -1,0 +1,10 @@
+{
+  "name": "qwen3.5-0.8b-iq4",
+  "type": "gguf",
+  "artifact": "bundles/Qwen3.5-0.8B-IQ4_XS.gguf",
+  "disk_mb": 470,
+  "min_free_ram_mb": 2200,
+  "max_vram_mb": 400,
+  "recommended_gpu_layers": 0,
+  "ctx_size": 1024
+}
