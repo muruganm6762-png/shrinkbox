@@ -17,4 +17,12 @@ python report.py
 ```
 
 ## Benchmark Results
-Run `python report.py` and paste the output here.
+
+| Name | ctx | n_pred | Free RAM (MB) | Sec | eval_tps | tps/GB |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `qwen3.5-0.8b-iq4` | 1024 | 64 | 2692 | 5.61 | 28.51 | 10.84 |
+| `qwen3.5-0.8b-iq4-fast` | 512 | 96 | 2655 | 3.80 | 33.46 | 12.91 |
+| `qwen3.5-0.8b-iq4-fast` | 512 | 96 | 2255 | 3.82 | 43.48 | 19.74 |
+| `qwen2.5-0.5b-q4km` | 512 | 96 | 2163 | 2.25 | 86.91 | 41.14 |
+| `qwen2.5-0.5b-q4km` | 512 | 96 | 2036 | 2.93 | 84.47 | 42.48 |
+| `smollm2-360m-q4km` | 512 | 96 | 2197 | 6.00 | 8.55 | 3.99 |
