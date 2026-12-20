@@ -1,0 +1,11 @@
+{
+  "name": "qwen2.5-0.5b-q4km",
+  "type": "gguf",
+  "artifact": "bundles/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "disk_mb": 491,
+  "min_free_ram_mb": 1600,
+  "max_vram_mb": 400,
+  "recommended_gpu_layers": 0,
+  "ctx_size": 512,
+  "n_predict": 96
+}
